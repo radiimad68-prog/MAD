@@ -1,0 +1,6 @@
+{
+  "name": "MAD — Imad Eddine RADI Voice Assistant",
+  "description": "Minimalist multilingual voice assistant for Imad Eddine RADI, speaking English, French, Arabic, and Spanish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
